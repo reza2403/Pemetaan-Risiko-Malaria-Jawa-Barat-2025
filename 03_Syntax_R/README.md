@@ -1,1 +1,0 @@
-Folder ini berisi syntax R yang digunakan dalam proses pengolahan dan analisis data epidemiologi spasial untuk pemetaan risiko malaria di Provinsi Jawa Barat tahun 2021–2025. Analisis mencakup perhitungan Raw Rate, Empirical Bayes Global, Empirical Bayes Lokal, pembentukan matriks bobot spasial, analisis Moran's I, dan LISA, serta visualisasi hasil analisis.
