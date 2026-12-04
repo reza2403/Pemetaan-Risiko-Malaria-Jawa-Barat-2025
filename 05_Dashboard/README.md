@@ -1,0 +1,1 @@
+Folder ini berisi dashboard interaktif pemetaan risiko malaria di Provinsi Jawa Barat. Dashboard menyajikan hasil analisis Raw Rate, Empirical Bayes Global, dan Empirical Bayes Lokal melalui visualisasi data, tabel, grafik, serta peta risiko. Dashboard dilengkapi fitur interaktif untuk membantu pengguna mengeksplorasi hasil analisis berdasarkan tahun dan metode estimasi.
