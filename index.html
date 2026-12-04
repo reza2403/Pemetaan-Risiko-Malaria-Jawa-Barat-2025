@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pemetaan Risiko Malaria | Kelompok 8</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #243047;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #10244b, #2456a0);
+  color: white;
+  padding: 65px 8%;
+}
+
+.tag {
+  color: #bfdbfe;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+header h1 {
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 18px 0;
+}
+
+header h2 {
+  color: #bfdbfe;
+  font-size: 21px;
+  font-weight: normal;
+}
+
+header p {
+  margin-top: 15px;
+  color: #e2e8f0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 22px;
+}
+
+.section-title {
+  color: #173568;
+  margin-bottom: 18px;
+  font-size: 24px;
+}
+
+.description {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 38px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(20, 50, 90, 0.09);
+}
+
+.card .icon {
+  font-size: 30px;
+}
+
+.card h3 {
+  color: #173568;
+  margin: 12px 0 8px;
+}
+
+.card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.card a {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.team {
+  margin-top: 40px;
+  padding: 25px;
+  background: #eaf1fc;
+  border-radius: 12px;
+}
+
+footer {
+  background: #10244b;
+  color: #dbeafe;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 55px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header h1 {
+    font-size: 27px;
+  }
+  header h2 {
+    font-size: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="tag">KELOMPOK 8 · EPIDEMIOLOGI SPASIAL</div>
+
+  <h1>PEMETAAN RISIKO MALARIA</h1>
+
+  <h2>Provinsi Jawa Barat Tahun 2025</h2>
+
+  <p>
+    Analisis Raw Rate dan Empirical Bayes Smoothing
+    untuk Pemetaan Risiko Penyakit Malaria.
+  </p>
+</header>
+
+<main class="container">
+
+  <section class="description">
+    <h2 class="section-title">Tentang Penelitian</h2>
+
+    <p>
+      Penelitian ini membahas pemetaan risiko malaria
+      di 27 kabupaten/kota Provinsi Jawa Barat tahun 2025.
+      Analisis dilakukan menggunakan Raw Rate,
+      Empirical Bayes Global, dan Empirical Bayes Lokal
+      untuk memperoleh estimasi angka kejadian malaria
+      yang lebih stabil.
+    </p>
+
+    <p style="margin-top:12px">
+      Penelitian juga mencakup analisis autokorelasi spasial
+      menggunakan Moran's I Global dan Local Indicators
+      of Spatial Association (LISA), serta analisis
+      sensitivitas parameter prior.
+    </p>
+  </section>
+
+  <h2 class="section-title">Dokumentasi Proyek</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">📄</div>
+      <h3>Laporan Akhir</h3>
+      <p>
+        Paper penelitian yang memuat latar belakang,
+        metode, hasil analisis, pembahasan, dan kesimpulan.
+      </p>
+      <a href="01_Report/">Lihat laporan →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>Dataset</h3>
+      <p>
+        Data malaria, data dictionary, dan
+        shapefile wilayah Provinsi Jawa Barat.
+      </p>
+      <a href="02_Dataset/">Lihat dataset →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>Syntax R</h3>
+      <p>
+        Kumpulan kode R untuk pengolahan data,
+        estimasi Empirical Bayes, dan analisis spasial.
+      </p>
+      <a href="03_Syntax_R/">Lihat syntax →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>R Markdown</h3>
+      <p>
+        File R Markdown dan hasil laporan HTML
+        untuk mendukung reproduksi analisis.
+      </p>
+      <a href="04_RMarkdown/">Lihat R Markdown →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🗺️</div>
+      <h3>Dashboard Interaktif</h3>
+      <p>
+        Visualisasi data dan pemetaan risiko malaria
+        secara interaktif.
+      </p>
+      <a href="05_Dashboard/">Lihat dashboard →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📽️</div>
+      <h3>Presentasi</h3>
+      <p>
+        Materi PowerPoint yang merangkum
+        proses dan hasil penelitian.
+      </p>
+      <a href="06_Presentation/">Lihat presentasi →</a>
+    </div>
+
+  </div>
+
+  <section class="team">
+    <h2 class="section-title">Identitas Kelompok</h2>
+    <p><b>Kelompok 8 — Epidemiologi Spasial</b></p>
+    <p>Program Studi Statistika</p>
+    <p>Universitas Padjadjaran</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>PEMETAAN RISIKO MALARIA · JAWA BARAT 2025</p>
+  <p>Kelompok 8 — Epidemiologi Spasial</p>
+</footer>
+
+</body>
+</html>
