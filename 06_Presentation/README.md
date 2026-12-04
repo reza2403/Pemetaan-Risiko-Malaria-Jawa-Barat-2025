@@ -1,1 +1,0 @@
-Folder ini berisi materi presentasi hasil proyek Epidemiologi Spasial mengenai pemetaan risiko malaria di Provinsi Jawa Barat tahun 2025. Materi presentasi mencakup latar belakang penelitian, tujuan, data dan metode analisis, hasil perhitungan Raw Rate dan Empirical Bayes Smoothing, visualisasi peta risiko, analisis Moran's I dan LISA, serta kesimpulan penelitian.
