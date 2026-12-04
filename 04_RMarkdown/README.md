@@ -1,1 +1,0 @@
-Folder ini berisi file R Markdown yang digunakan untuk menyusun laporan analisis epidemiologi spasial pemetaan risiko malaria di Provinsi Jawa Barat. File mencakup source code dalam format Rmd serta hasil render dalam format HTML yang memuat proses analisis, tabel, visualisasi, dan hasil perhitungan.
